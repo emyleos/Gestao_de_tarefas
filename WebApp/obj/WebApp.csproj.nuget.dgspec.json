@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\emyle\\source\\repos\\WebApp\\WebApp.csproj": {}
+    "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\WebApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\emyle\\source\\repos\\WebApp\\WebApp.csproj": {
+    "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\WebApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\emyle\\source\\repos\\WebApp\\WebApp.csproj",
+        "projectUniqueName": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\WebApp.csproj",
         "projectName": "WebApp",
-        "projectPath": "C:\\Users\\emyle\\source\\repos\\WebApp\\WebApp.csproj",
+        "projectPath": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\WebApp.csproj",
         "packagesPath": "C:\\Users\\emyle\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\emyle\\source\\repos\\WebApp\\obj\\",
+        "outputPath": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

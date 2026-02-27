@@ -1,13 +1,15 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using WebApp.Data;
+using System.Net;
+using System.Net.Mail;
 using WebApp.Models;
+//using Microsoft.EntityFrameworkCore;
+//using System;
+//using System.Collections.Generic;
+//using System.Linq;
+//using System.Threading.Tasks;
+//using WebApp.Data;
 
 namespace WebApp.Pages.Tarefas
 {
@@ -28,6 +30,28 @@ namespace WebApp.Pages.Tarefas
             return Page();
         }
 
+        //Envia o email com a tarefa para o empregado
+        public async Task EnviarEmail(string emailEmpregado, string nomeEmpregado, string tarefaEmpregado)
+        {
+            var smtpClient = new SmtpClient("smtp.gmail.com")
+            {
+                Port = 587,
+                Credentials = new NetworkCredential("email@gmail.com", "senha"),
+                EnableSsl = true,
+            };
+
+            var mailMessage = new MailMessage
+            {
+                From = new MailAddress("email@gmail.com"),
+                Subject = "Nova tarefa " + nomeEmpregado,
+                Body = tarefaEmpregado,
+                IsBodyHtml = false,
+            };
+
+            mailMessage.To.Add(emailEmpregado);
+
+            await smtpClient.SendMailAsync(mailMessage);
+        }
 
         [BindProperty]
         public Tarefa Tarefa { get; set; } = default!;
@@ -47,7 +71,14 @@ namespace WebApp.Pages.Tarefas
                 _context.Tarefa.Add(Tarefa);
                 await _context.SaveChangesAsync();
 
-                return RedirectToPage("./Index");
+                var usuario = await _context.Usuario.FindAsync(Tarefa.UsuarioId);
+
+                if (usuario != null && usuario.Email != null)
+                {
+                    await EnviarEmail(usuario.Email, usuario.NomeCompleto, Tarefa.Descritivo);
+                }
+
+                return RedirectToPage("/Index");
             }
             catch (Exception ex)
             {

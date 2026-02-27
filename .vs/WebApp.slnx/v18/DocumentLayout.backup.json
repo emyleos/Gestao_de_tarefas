@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|c:\\users\\emyle\\source\\repos\\gestao_de_tarefas\\webapp\\pages\\tarefas\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|solutionrelative:webapp\\pages\\tarefas\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\Pages\\Tarefas\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApp\\Pages\\Tarefas\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\Pages\\Tarefas\\Create.cshtml.cs",
+              "RelativeToolTip": "WebApp\\Pages\\Tarefas\\Create.cshtml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwFAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T21:21:46.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2d+rSoAKZpA=",
+  "dgSpecHash": "lw220kKw5bE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\emyle\\source\\repos\\WebApp\\WebApp.csproj",
+  "projectFilePath": "C:\\Users\\emyle\\source\\repos\\Gestao_de_tarefas\\WebApp\\WebApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\emyle\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\emyle\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
