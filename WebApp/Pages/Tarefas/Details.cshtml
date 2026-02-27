@@ -1,0 +1,43 @@
+﻿@page
+@model WebApp.Pages.Tarefas.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Tarefa</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Tarefa.Descritivo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Tarefa.Descritivo)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Tarefa.Titulo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Tarefa.Titulo)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Tarefa.DataLimite)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Tarefa.DataLimite)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Tarefa.Usuario)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Tarefa.Usuario.Id)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Tarefa.Id">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

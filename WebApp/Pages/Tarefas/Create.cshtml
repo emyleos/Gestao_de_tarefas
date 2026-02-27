@@ -1,0 +1,48 @@
+﻿@page
+@model WebApp.Pages.Tarefas.CreateModel
+
+        @{
+        ViewData["Title"] = "Create";
+        }
+        
+        <h1>Create</h1>
+        
+    <h4>Tarefa</h4>
+    <hr />
+    <div class="row">
+    <div class="col-md-4">
+    <form method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Tarefa.Descritivo" class="control-label"></label>
+                <input asp-for="Tarefa.Descritivo" class="form-control" />
+                <span asp-validation-for="Tarefa.Descritivo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Tarefa.Titulo" class="control-label"></label>
+                <input asp-for="Tarefa.Titulo" class="form-control" />
+                <span asp-validation-for="Tarefa.Titulo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Tarefa.DataLimite" class="control-label"></label>
+                <input asp-for="Tarefa.DataLimite" class="form-control" />
+                <span asp-validation-for="Tarefa.DataLimite" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Tarefa.UsuarioId" class="control-label"></label>
+                <select asp-for="Tarefa.UsuarioId" class ="form-control" asp-items="Model.Usuarios"></select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
